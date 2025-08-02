@@ -39,7 +39,7 @@ done
 #    - `-t image/png`: Informa à área de transferência que os dados recebidos
 #      são do tipo "imagem PNG", e não texto. Este é o passo crucial.
 
-if maim -s | xclip -selection clipboard -t image/png; then
+if maim -s | copyq copy; then
   # Se o comando for bem-sucedido, envia uma notificação.
   notify-send "Screenshot Copiado" "A área selecionada foi copiada para a área de transferência." -i "camera-photo"
 else
